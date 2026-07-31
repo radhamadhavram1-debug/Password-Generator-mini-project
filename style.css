@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+body{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: #809bce;
+  
+}
+
+.container{
+    color: #666b5e; 
+    background-color: #fff0d4;
+    width:fit-content;
+    margin-top: 10%;
+    height: 30%;
+    padding: 25px;
+    border: 3px solid white;
+    border-radius: 5%;
+  
+}
+
+.heading, .inputBox, .slider, .passLength, .listContent{
+    margin: 10px;
+    
+}
+
+#input{
+    height: 30px;
+    width: 100%;
+    border: none; 
+    padding: 5px;
+}
+
+.inputBox{
+    margin: 10px;
+}
+
+#slider{
+    width: 100%; 
+}
+
+.passLength {
+    width: 90%; 
+    display: flex;
+    justify-content: space-between;
+}
+
+#rangeValue, #lengthContent{
+    display: inline-block;
+}
+
+.listItem{
+    width: 100%; 
+    display: flex;
+    justify-content: space-between;
+}
+
+.genPassword{
+    padding: 10px 20px 10px 20px;
+    text-align: center;
+    background-color: rgb(47, 84, 136);
+    color: white; 
+    font-weight: 800;
+    width: 100%;
+    border: 1px solid black; 
+}

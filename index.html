@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2 class="heading">Password  Genertor</h2>
+        <div class="inputBox">
+            <input id="input" type="text" placeholder="write something" />
+        </div>
+        <div class="slider">
+            <input id="slider" type="range" min="0" max="10" />
+        </div>
+        <div class="passLength">
+            <h3 id="lengthContent">Password length</h3>
+            <div id="rangeValue">0</div>
+        </div>
+        <section class="listContent">
+            <ul>
+                <li class="listItem"> 
+                    <label for="first">condition</label>
+                    <input id="first" type="checkbox" >
+                </li>
+
+                <li class="listItem"> 
+                    <label for="sec">condition</label>
+                    <input id="first" type="checkbox" >
+                </li>
+
+                <li class="listItem"> 
+                    <label for="third">condition</label>
+                    <input id="first" type="checkbox" >
+                </li>
+
+                <li class="listItem"> 
+                    <label for="fourth">condition</label>
+                    <input id="first" type="checkbox" >
+                </li>
+
+                <li class="listItem"> 
+                    <label for="fifth">condition</label>
+                    <input id="first" type="checkbox" >
+                </li>
+            </ul>
+        </section>
+
+        <div class="genPassword" type="button" >Generate Password</div>
+    </div>
+
+    <script src="sccript.js"></script>
+</body>
+
+</html>
