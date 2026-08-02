@@ -6,47 +6,52 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Password Calculator</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=content_copy" />
 </head>
 
 <body>
     <div class="container">
-        <h2 class="heading">Password  Genertor</h2>
+        <h2 class="heading">Password Genertor</h2>
         <div class="inputBox">
-            <input id="input" type="text" placeholder="write something" />
+            <input id="input" type="text" placeholder="write something" readonly />
+            <span class="material-symbols-outlined">
+               <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M360-240q-33 0-56.5-23.5T280-320v-480q0-33 23.5-56.5T360-880h360q33 0 56.5 23.5T800-800v480q0 33-23.5 56.5T720-240H360Zm0-80h360v-480H360v480ZM200-80q-33 0-56.5-23.5T120-160v-560h80v560h440v80H200Zm160-240v-480 480Z"/></svg>
+            </span>
         </div>
         <div class="slider">
-            <input id="slider" type="range" value="6" min="2" max="12" />
+            <input id="slider" type="range" value="2" min="2" max="12" />
         </div>
         <div class="passLength">
             <h3 id="lengthContent">Password length</h3>
-            <div id="rangeValue">0</div>
+            <div id="rangeValue">2</div>
         </div>
         <section class="listContent">
             <ul>
-                <li class="listItem"> 
+                <li class="listItem">
                     <label for="first">include numbers 0-9</label>
-                    <input id="first"  type="checkbox" checked >
+                    <input id="Numbers" class="checkbox" type="checkbox">
                 </li>
 
-                <li class="listItem"> 
+                <li class="listItem">
                     <label for="sec">include uppercase alphabets (A-Z)</label>
-                    <input id="sec" type="checkbox" >
+                    <input id="Uppercase" class="checkbox" type="checkbox">
                 </li>
 
-                <li class="listItem"> 
+                <li class="listItem">
                     <label for="third">include lowercase alphabets (a-z)</label>
-                    <input id="third" type="checkbox" >
+                    <input id="Lowercase" class="checkbox" type="checkbox">
                 </li>
 
-                <li class="listItem"> 
+                <li class="listItem">
                     <label for="fourth">include special symbols </label>
-                    <input id="fourth" type="checkbox" >
+                    <input id="Symbols" class="checkbox" type="checkbox">
                 </li>
 
             </ul>
         </section>
 
-        <div class="genPassword" type="button" >Generate Password</div>
+        <div class="genPassword" type="button">Generate Password</div>
     </div>
 
     <script src="sccript.js"></script>
